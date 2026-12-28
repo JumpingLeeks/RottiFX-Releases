@@ -1,2 +1,35 @@
-# RottiFX-Releases
-for RottiFX-Releases
+# Rotti FX
+
+마비노기 모바일 Windows 클라이언트에서 보스 처치와 브레이크 연출을 표시하고 전투 기록을 확인할 수 있는 비공식 도구입니다.
+
+## 다운로드
+
+**[최신 설치 파일 다운로드 · Windows x64](https://download.rotti-fx.workers.dev/)**
+
+고정 주소는 [download.rotti-fx.workers.dev](https://download.rotti-fx.workers.dev/)입니다. 새 버전이 나오면 같은 주소에서 최신 정식 빌드를 받을 수 있습니다.
+
+- [최신 릴리스와 변경 사항](https://github.com/JumpingLeeks/RottiFX-Releases/releases/latest)
+- [현재 버전, 빌드 번호와 SHA-256 확인](https://download.rotti-fx.workers.dev/version)
+- [이전 릴리스 보기](https://github.com/JumpingLeeks/RottiFX-Releases/releases)
+
+## 설치와 첫 실행
+
+1. Windows 10 버전 1703 이상 또는 Windows 11의 x64 환경과 .NET Framework 4.8 이상이 필요합니다. 기존 버전을 직접 업데이트할 때는 Studio 작업을 저장하고 창을 닫은 뒤 Rotti FX 트레이 메뉴에서 **완전 종료**를 선택하세요.
+2. 설치 프로그램과 Rotti FX 본체는 관리자 권한을 요청합니다. Studio와 CLI는 일반 권한으로 실행하세요.
+3. 미리보기 아래에서 테마를 선택하고 하단의 **보스 처치** 또는 **브레이크**로 연출을 확인하세요.
+4. 실시간 전투 연출에는 [Npcap](https://npcap.com/#download)이 필요합니다. 설치 파일에 포함되어 있지 않으므로 사용 조건을 확인한 뒤 별도로 설치하고 **게임 연결**을 누르세요.
+
+## 내 테마 만들기
+
+- 상단 **스튜디오**를 열고 **파일 → 열기**에서 슬롯, 테마 파일 또는 서체를 선택하세요. PNG는 원화 및 제목, 처치 배경, 테두리 편집창에서 넣습니다.
+- **파일 → 저장**은 선택한 슬롯의 테마 전체를 교체합니다. 1~5번 중 저장할 번호와 이름을 확인하세요. 저장 후 본체의 **내 테마**에서 해당 번호를 선택하세요.
+- **파일 → 내보내기**는 테마 전체를, **현재 장면 내보내기**는 해당 장면만 파일로 저장합니다. 슬롯은 변경되지 않습니다.
+- Studio의 **정보** 메뉴에서 도움말, AI 연결, 저작권 및 라이선스를 확인할 수 있습니다. CLI 안내는 설치 폴더에서 `rottifx-cli.exe --help`로 확인하세요.
+
+## 기록과 개인정보
+
+전투 기록은 이 PC에 저장됩니다. 원본 패킷에는 캐릭터 정보나 채팅이 포함될 수 있습니다. 앱을 제거해도 설정, 테마와 기록은 남습니다.
+
+**버그 제보 제목, 본문과 댓글은 GitHub에 공개됩니다.** 선택한 사용 환경, 진단 로그와 이미지는 비공개로 30일간 보관합니다. 제보 전에 개인정보를 가려 주세요.
+
+Rotti FX는 게임 제작사와 별개의 도구입니다. 게임 서비스 이용약관을 확인하세요.
